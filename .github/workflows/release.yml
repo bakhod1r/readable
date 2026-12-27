@@ -41,7 +41,7 @@ jobs:
             echo "::error::no CHANGELOG.md section for ${version}"; exit 1
           fi
           cat RELEASE_NOTES.md
-      - uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+      - uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3.1.0
         with:
           body_path: RELEASE_NOTES.md
           prerelease: ${{ startsWith(github.ref_name, 'v0.') || contains(github.ref_name, '-') }}
